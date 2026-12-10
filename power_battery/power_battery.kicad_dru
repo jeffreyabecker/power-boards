@@ -1,0 +1,7 @@
+(version 1)
+(rule "U1 pads at the antenna notch"
+  (condition "A.Pad_Number == '36' || A.Pad_Number == '37' || A.Pad_Number == '38' || A.Pad_Number == '39' || A.Pad_Number == '40' || A.Pad_Number == '41' || A.Pad_Number == '42' || A.Pad_Number == '43' || A.Pad_Number == '44' || A.Pad_Number == '45' || A.Pad_Number == '46' || A.Pad_Number == '47' || A.Pad_Number == '48' || A.Pad_Number == '50' || A.Pad_Number == '53'")
+  (constraint edge_clearance (min 0.07mm)))
+(rule "U1 pads thermal at the antenna notch"
+  (condition "A.Pad_Number == '36' || A.Pad_Number == '37' || A.Pad_Number == '38' || A.Pad_Number == '39' || A.Pad_Number == '40' || A.Pad_Number == '41' || A.Pad_Number == '42' || A.Pad_Number == '43' || A.Pad_Number == '44' || A.Pad_Number == '45' || A.Pad_Number == '46' || A.Pad_Number == '47' || A.Pad_Number == '48' || A.Pad_Number == '50' || A.Pad_Number == '53'")
+  (constraint thermal_spoke_width (min 0.1mm)))

@@ -1,0 +1,64 @@
+** Drc report for power_battery.kicad_pcb **
+** Created on 2026-12-05T10:12:27 **
+** Report includes: Errors, Exclusions **
+
+** Found 10 DRC violations **
+[annular_width]: Annular width (board setup constraints min annular width 0.1000 mm; actual 0.0028 mm)
+    Rule: board setup constraints; error
+    @(169.6856 mm, 75.1592 mm): PTH pad [<no net>] of J1
+[annular_width]: Annular width (board setup constraints min annular width 0.1000 mm; actual 0.0028 mm)
+    Rule: board setup constraints; error
+    @(169.6856 mm, 69.3792 mm): PTH pad [<no net>] of J1
+[clearance]: Clearance violation ( clearance 0.2000 mm; actual 0.0540 mm)
+    Local override; error
+    @(153.1500 mm, 76.6200 mm): Pad 38 [/VSYS] of U1 on F.Cu
+    @(153.6500 mm, 76.0200 mm): Track [+5V] on F.Cu, length 3.2527 mm
+[clearance]: Clearance violation ( clearance 0.2000 mm; actual 0.1202 mm)
+    Local override; error
+    @(152.9000 mm, 76.4300 mm): Via [/VSYS] on F.Cu - B.Cu
+    @(153.6500 mm, 76.0200 mm): Track [+5V] on F.Cu, length 3.2527 mm
+[clearance]: Clearance violation ( clearance 0.2000 mm; actual 0.1600 mm)
+    Local override; error
+    @(151.4000 mm, 77.8700 mm): Pad 2 [unconnected-(U1-LED3-Pad2)] of U1 on F.Cu
+    @(151.4000 mm, 80.3700 mm): Track [/LX] on F.Cu, length 2.0000 mm
+[clearance]: Clearance violation ( clearance 0.2000 mm; actual 0.1701 mm)
+    Local override; error
+    @(169.6856 mm, 75.1592 mm): PTH pad [<no net>] of J1
+    @(168.6156 mm, 75.4692 mm): Pad A1B12 [GND] of J1 on F.Cu
+[clearance]: Clearance violation ( clearance 0.2000 mm; actual 0.1701 mm)
+    Local override; error
+    @(169.6856 mm, 69.3792 mm): PTH pad [<no net>] of J1
+    @(168.6156 mm, 69.0692 mm): Pad B1A12 [GND] of J1 on F.Cu
+[copper_edge_clearance]: Board edge clearance violation (board setup constraints edge clearance 0.5000 mm; actual 0.4963 mm)
+    Rule: board setup constraints edge; error
+    @(124.6300 mm, 59.8700 mm): Rectangle on Edge.Cuts
+    @(125.1000 mm, 59.9300 mm): Zone [GND] on B.Cu, priority 0
+[copper_edge_clearance]: Board edge clearance violation (board setup constraints edge clearance 0.5000 mm; actual 0.3944 mm)
+    Rule: board setup constraints edge; error
+    @(124.6300 mm, 59.8700 mm): Rectangle on Edge.Cuts
+    @(173.3356 mm, 76.5892 mm): PTH pad 3 [GND] of J1
+[copper_edge_clearance]: Board edge clearance violation (board setup constraints edge clearance 0.5000 mm; actual 0.3944 mm)
+    Rule: board setup constraints edge; error
+    @(124.6300 mm, 59.8700 mm): Rectangle on Edge.Cuts
+    @(173.3356 mm, 67.9492 mm): PTH pad 4 [GND] of J1
+
+** Found 2 unconnected pads **
+[unconnected_items]: Missing connection between items
+    Local override; error
+    @(162.4700 mm, 70.6000 mm): Track [/USB_DP] on F.Cu, length 1.6400 mm
+    @(158.5550 mm, 70.6000 mm): Track [/USB_DP] on F.Cu, length 4.5150 mm
+[unconnected_items]: Missing connection between items
+    Local override; error
+    @(158.5550 mm, 72.5000 mm): Track [/USB_DN] on F.Cu, length 3.4579 mm
+    @(165.0048 mm, 72.5000 mm): Track [/USB_DN] on F.Cu, length 4.1748 mm
+
+** Found 0 Footprint errors **
+
+** Ignored checks **
+    - Footprint has no courtyard defined
+    - Track endpoint not centered on via
+    - Tuning profile track geometries
+    - Footprint doesn't match symbol's footprint filters
+    - Footprint component type doesn't match footprint pads
+
+** End of Report **
